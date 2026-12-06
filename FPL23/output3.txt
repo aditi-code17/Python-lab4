@@ -1,0 +1,7 @@
+Rows Before Dedup: 4
+Duplicates Removed: 1
+Missing Values Imputed: 0
+Cleaned Data:
+Tara | Age: 19.0 | Score: 80.00
+Karan | Age: 21.0 | Score: 75.50
+Simran | Age: 20.0 | Score: 95.00

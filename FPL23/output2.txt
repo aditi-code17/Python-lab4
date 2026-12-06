@@ -1,0 +1,8 @@
+Rows Before Dedup: 4
+Duplicates Removed: 0
+Missing Values Imputed: 2
+Cleaned Data:
+Ananya | Age: 22.0 | Score: 84.25
+Vikram | Age: 22.0 | Score: 81.50
+Meera | Age: 20.0 | Score: 91.75
+Dev | Age: 24.0 | Score: 68.50

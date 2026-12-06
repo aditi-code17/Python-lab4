@@ -1,0 +1,8 @@
+Rows Before Dedup: 5
+Duplicates Removed: 1
+Missing Values Imputed: 2
+Cleaned Data:
+Riya | Age: 20.0 | Score: 88.50
+Aarav | Age: 20.0 | Score: 92.00
+Kabir | Age: 21.0 | Score: 85.50
+Neha | Age: 19.0 | Score: 76.00
