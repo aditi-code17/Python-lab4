@@ -1,0 +1,5 @@
+Total Sales: 165500.00
+Average Sales: 41375.00
+Highest Month: Q4 (52000.00)
+Lowest Month: Q1 (34000.00)
+Saved: sales_line.png, sales_bar.png

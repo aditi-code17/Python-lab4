@@ -1,0 +1,5 @@
+Total Sales: 85200.00
+Average Sales: 17040.00
+Highest Month: Apr (24800.00)
+Lowest Month: Feb (9200.00)
+Saved: sales_line.png, sales_bar.png
