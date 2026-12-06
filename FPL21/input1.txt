@@ -1,0 +1,6 @@
+5
+IT Aman 50000
+HR Priya 40000
+IT Neha 60000
+Sales Rohan 45000
+HR Karan 42000

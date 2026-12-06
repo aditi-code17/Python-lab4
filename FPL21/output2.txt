@@ -1,0 +1,3 @@
+Admin | Total: 38250.25 | Avg: 38250.25
+Finance | Total: 120001.00 | Avg: 60000.50
+Tech | Total: 72000.00 | Avg: 72000.00
