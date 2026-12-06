@@ -1,0 +1,5 @@
+Electronics | Total: 15200.00 | Avg: 15200.00 | Orders: 1
+Home | Total: 13570.75 | Avg: 6785.38 | Orders: 2
+Fitness | Total: 10001.00 | Avg: 5000.50 | Orders: 2
+Top Category: Electronics (15200.00)
+Saved: category_sales.png

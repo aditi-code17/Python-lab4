@@ -1,0 +1,6 @@
+Beverages | Total: 1200.00 | Avg: 1200.00 | Orders: 1
+Dairy | Total: 950.00 | Avg: 950.00 | Orders: 1
+Snacks | Total: 850.00 | Avg: 850.00 | Orders: 1
+Stationery | Total: 640.00 | Avg: 640.00 | Orders: 1
+Top Category: Beverages (1200.00)
+Saved: category_sales.png

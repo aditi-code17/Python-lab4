@@ -1,0 +1,6 @@
+Electronics | Total: 21000.00 | Avg: 10500.00 | Orders: 2
+Clothing | Total: 10500.00 | Avg: 5250.00 | Orders: 2
+Groceries | Total: 3200.00 | Avg: 3200.00 | Orders: 1
+Books | Total: 2100.00 | Avg: 2100.00 | Orders: 1
+Top Category: Electronics (21000.00)
+Saved: category_sales.png

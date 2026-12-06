@@ -1,0 +1,5 @@
+4
+Snacks 850
+Beverages 1200
+Stationery 640
+Dairy 950

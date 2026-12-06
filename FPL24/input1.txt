@@ -1,0 +1,7 @@
+6
+Electronics 12500
+Clothing 4500
+Electronics 8500
+Groceries 3200
+Clothing 6000
+Books 2100
