@@ -1,1 +1,4 @@
-numpy echo pandas echo matplotlib echo seaborn
+numpy
+pandas
+matplotlib
+seaborn
